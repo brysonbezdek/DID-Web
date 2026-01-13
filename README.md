@@ -6,7 +6,7 @@ A local `did:web` sandbox for testing DID mechanics. Serves `did:web:dev.yona.lo
 
 - macOS
 - Node.js 18+
-- pnpm
+- npm
 
 ## Setup
 
