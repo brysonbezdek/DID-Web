@@ -1,0 +1,27 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1"
+  ],
+  "id": "did:web:dev.yona.local",
+  "verificationMethod": [
+    {
+      "id": "did:web:dev.yona.local#key-1",
+      "type": "Ed25519VerificationKey2020",
+      "controller": "did:web:dev.yona.local",
+      "publicKeyMultibase": "z6Mkmf1Ad4GQsjS7jqtWsDK4aV6d1zeGkuc4zngucrUEST9f"
+    }
+  ],
+  "authentication": [
+    "did:web:dev.yona.local#key-1"
+  ],
+  "assertionMethod": [
+    "did:web:dev.yona.local#key-1"
+  ],
+  "service": [
+    {
+      "id": "did:web:dev.yona.local#messaging",
+      "type": "DIDCommMessaging",
+      "serviceEndpoint": "https://dev.yona.local/api/didcomm"
+    }
+  ]
+}
